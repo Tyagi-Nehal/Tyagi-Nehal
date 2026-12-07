@@ -26,7 +26,7 @@
 class Nehal:
     role        = "Aspiring AI & Data Engineer"
     university  = "Manipal Institute of Technology, Bengaluru (2023–2027)"
-    cgpa        = "8.06 / 10.0"
+    cgpa        = "8.12 / 10.0"
     building    = ["ML pipelines", "adaptive auth systems", "forecasting models"]
     beyond_code = "Charter President @ MAHE Bengaluru Toastmasters 🎤"
     fun_fact    = "Scored 99/100 in CS boards — the bug bit early 🐛"
